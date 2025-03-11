@@ -71,13 +71,13 @@ netherite = 0.8
   - If a modifier of `+0.2` is applied, the jump strength becomes `1.0`, allowing the horse to reach **5.5 blocks** (the maximum possible height).
 
 ### Loot Drop Chances
-Each shoe type has a **loot drop chance** when a horse is defeated. This value is a float between `0` and `1`:
+Each shoe type has a **loot drop chance** in nether related chest (ruins, bastion, fortress etc...) . This value is a float between `0` and `1`:
 ```plaintext
 iron = 0.15
 gold = 0.10
 diamond = 0.06
 netherite = 0.03
 ```
-- For example, `0.15` means a **15% chance** for an iron shoe to drop upon defeat.
+- For example, `0.15` means a **15% chance** for an iron shoe to spawn in a loot chest.
 
 ---
