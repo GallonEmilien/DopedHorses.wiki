@@ -3,7 +3,9 @@
 ## Loading a Configuration
 
 If you need to load a configuration into your server, watch this short tutorial:
-▶️ [How to Load a Config for a Server](https://youtu.be/X2e7NfN8f10)
+▶️ [How to Load a Config for a Server](https://youtu.be/X2e7NfN8f10) 
+
+(it will soon be remade, the video is horrible)
 
 ---
 
