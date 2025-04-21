@@ -1,8 +1,4 @@
-# Crafting Recipes: Horse Shoes and Nails
 
-Below are the crafting recipes for the different types of Horse Shoes and their corresponding Nails in the **Doped Horses** mod.
-
----
 
 ## Diamond Set
 
